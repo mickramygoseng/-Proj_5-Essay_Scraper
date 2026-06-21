@@ -37,8 +37,7 @@ elif fetch_snapshots.lower() == "n":
 if scrape.lower() == "y":
     container = {
         "title" : [],
-        "url" : [],
-        "essay": []
+        "url" : []
     }
 
     df_snapshots = pd.read_csv(SNAPSHOTS_CSV)
